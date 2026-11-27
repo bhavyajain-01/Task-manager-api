@@ -28,6 +28,61 @@ DB_PASSWORD=postgres
 DB_HOST=localhost
 DB_PORT=5432
 
+Task Creation & Breakdown
+
+Create task with subtasks: Test POST requests creating a task with nested subtasks (such as "Initiate bank transfer" and "Send rent amount via online banking").
+
+Screenshot URL: [Add screenshot URL here]
+
+Natural language task parsing: Test natural language task input (post natural text form.png), verifying parser output and handling bad parser output (empty title, wrong type) with a breakpoint in debug mode.
+
+Screenshot URL: [Add screenshot URL here]
+
+Subtask constraints: Verify subtask creation and ensure subtasks of subtasks are rejected/handled properly.
+
+Screenshot URL: [Add screenshot URL here]
+
+Reading, Filtering, Search, Ordering & Pagination
+
+Get all tasks & single task by ID: Verify GET /api/tasks/ and GET /api/tasks/{id}/, including handling unknown IDs.
+
+Screenshot URL: [Add screenshot URL here]
+
+Get subtasks: Verify retrieving subtasks for a parent task (get subtasks.png).
+
+Screenshot URL: [Add screenshot URL here]
+
+Combined query parameters: Confirm that filtering, search, ordering, and pagination all work together in one request, as well as individually:
+
+Pagination (GET /api/tasks/?page=2, page size 10)
+
+Filter by completion (GET /api/tasks/?completed=true)
+
+Filter by priority (GET /api/tasks/?priority=high)
+
+Search title and description (GET /api/tasks/?search=rent)
+
+Ordering (GET /api/tasks/?ordering=-created_at)
+
+Screenshot URL: [Add screenshot URL here]
+
+Updates, Deletion, Priority & Idempotency
+
+Update & delete requests: Test PUT and PATCH updates (put request.png, patch request.png) and DELETE requests (delete request.png, delete request by id.png), including empty/invalid input and impossible dates.
+
+Screenshot URL: [Add screenshot URL here]
+
+Priority endpoint: Test GET /api/tasks/priority/{level}/ (detail=False action) and verify a 400 response for invalid priority levels.
+
+Screenshot URL: [Add screenshot URL here]
+
+Idempotency key: Test sending requests with an idempotency key (idempotency_key.png) and repeating the same key with a different body.
+
+Screenshot URL: [Add screenshot URL here]
+
+
+
+
 # Optional: only required if you swap in an LLM-backed implementation
 LLM_API_KEY=docker compose up -d
 
