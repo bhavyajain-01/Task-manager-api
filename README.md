@@ -74,11 +74,11 @@ Screenshot URL: [Add screenshot URL here]
 
 Priority endpoint: Test GET /api/tasks/priority/{level}/ (detail=False action) and verify a 400 response for invalid priority levels.
 
-Screenshot URL: [Add screenshot URL here]
+Screenshot URL: []
 
 Idempotency key: Test sending requests with an idempotency key (idempotency_key.png) and repeating the same key with a different body.
 
-Screenshot URL: [Add screenshot URL here]
+Screenshot URL: [screenshots/Idempotency_Key.png]
 
 
 
