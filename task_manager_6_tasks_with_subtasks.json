@@ -1,0 +1,331 @@
+{
+  "tasks_with_subtasks": [
+    {
+      "id": 1,
+      "endpoint": "POST /api/tasks/",
+      "headers": {
+        "Content-Type": "application/json",
+        "Idempotency-Key": "task-001"
+      },
+      "body": {
+        "title": "Pay monthly rent",
+        "description": "Transfer monthly apartment rent to landlord before due date",
+        "completed": false,
+        "due_date": "2026-12-01",
+        "priority": "high"
+      },
+      "subtasks": [
+        {
+          "endpoint": "POST /api/tasks/1/subtasks/",
+          "body": {
+            "title": "Check checking account balance",
+            "description": "Verify sufficient funds are available for the rent transfer",
+            "completed": true,
+            "due_date": "2026-11-29",
+            "priority": "high"
+          }
+        },
+        {
+          "endpoint": "POST /api/tasks/1/subtasks/",
+          "body": {
+            "title": "Initiate bank transfer",
+            "description": "Send rent amount via online banking portal",
+            "completed": false,
+            "due_date": "2026-11-30",
+            "priority": "high"
+          }
+        },
+        {
+          "endpoint": "POST /api/tasks/1/subtasks/",
+          "body": {
+            "title": "Save payment receipt",
+            "description": "Download PDF confirmation and store in rent folder",
+            "completed": false,
+            "due_date": "2026-12-01",
+            "priority": "low"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "endpoint": "POST /api/tasks/",
+      "headers": {
+        "Content-Type": "application/json",
+        "Idempotency-Key": "task-002"
+      },
+      "body": {
+        "title": "Deploy Task Manager API",
+        "description": "Prepare and deploy the Django REST Framework service to production",
+        "completed": false,
+        "due_date": "2026-12-05",
+        "priority": "high"
+      },
+      "subtasks": [
+        {
+          "endpoint": "POST /api/tasks/2/subtasks/",
+          "body": {
+            "title": "Run database migrations",
+            "description": "Execute makemigrations and migrate on Postgres container",
+            "completed": true,
+            "due_date": "2026-12-03",
+            "priority": "high"
+          }
+        },
+        {
+          "endpoint": "POST /api/tasks/2/subtasks/",
+          "body": {
+            "title": "Verify environment variables",
+            "description": "Ensure LLM_API_KEY and DB credentials are configured securely",
+            "completed": false,
+            "due_date": "2026-12-04",
+            "priority": "high"
+          }
+        },
+        {
+          "endpoint": "POST /api/tasks/2/subtasks/",
+          "body": {
+            "title": "Run Postman smoke test suite",
+            "description": "Validate all CRUD, subtask, idempotency, and error endpoints",
+            "completed": false,
+            "due_date": "2026-12-05",
+            "priority": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "endpoint": "POST /api/tasks/",
+      "headers": {
+        "Content-Type": "application/json",
+        "Idempotency-Key": "task-003"
+      },
+      "body": {
+        "title": "Plan quarterly team offsite",
+        "description": "Organize logistics, venue, and agenda for Q1 team offsite",
+        "completed": false,
+        "due_date": "2026-12-15",
+        "priority": "medium"
+      },
+      "subtasks": [
+        {
+          "endpoint": "POST /api/tasks/3/subtasks/",
+          "body": {
+            "title": "Shortlist conference venues",
+            "description": "Compare quotes and capacity for three local venues",
+            "completed": true,
+            "due_date": "2026-12-08",
+            "priority": "medium"
+          }
+        },
+        {
+          "endpoint": "POST /api/tasks/3/subtasks/",
+          "body": {
+            "title": "Send dietary preference survey",
+            "description": "Collect meal restrictions and travel needs from attendees",
+            "completed": false,
+            "due_date": "2026-12-10",
+            "priority": "low"
+          }
+        },
+        {
+          "endpoint": "POST /api/tasks/3/subtasks/",
+          "body": {
+            "title": "Draft workshop schedule",
+            "description": "Finalize session timings and speaker slots",
+            "completed": false,
+            "due_date": "2026-12-14",
+            "priority": "medium"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "endpoint": "POST /api/tasks/",
+      "headers": {
+        "Content-Type": "application/json",
+        "Idempotency-Key": "task-004"
+      },
+      "body": {
+        "title": "Complete annual tax filing",
+        "description": "Gather financial records and submit annual tax return",
+        "completed": false,
+        "due_date": "2026-12-20",
+        "priority": "high"
+      },
+      "subtasks": [
+        {
+          "endpoint": "POST /api/tasks/4/subtasks/",
+          "body": {
+            "title": "Download bank interest certificates",
+            "description": "Collect annual interest statements from all savings accounts",
+            "completed": false,
+            "due_date": "2026-12-12",
+            "priority": "medium"
+          }
+        },
+        {
+          "endpoint": "POST /api/tasks/4/subtasks/",
+          "body": {
+            "title": "Compile deductible expense receipts",
+            "description": "Organize medical, charity, and investment proof documents",
+            "completed": false,
+            "due_date": "2026-12-16",
+            "priority": "high"
+          }
+        },
+        {
+          "endpoint": "POST /api/tasks/4/subtasks/",
+          "body": {
+            "title": "Review draft return with accountant",
+            "description": "Verify calculations before final e-filing submission",
+            "completed": false,
+            "due_date": "2026-12-19",
+            "priority": "high"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "endpoint": "POST /api/tasks/",
+      "headers": {
+        "Content-Type": "application/json",
+        "Idempotency-Key": "task-005"
+      },
+      "body": {
+        "title": "Prepare API documentation",
+        "description": "Write comprehensive README.md and OpenAPI specification",
+        "completed": false,
+        "due_date": "2026-12-10",
+        "priority": "medium"
+      },
+      "subtasks": [
+        {
+          "endpoint": "POST /api/tasks/5/subtasks/",
+          "body": {
+            "title": "Document setup and Docker steps",
+            "description": "Add venv, pip install, Postgres setup, and migrate commands",
+            "completed": true,
+            "due_date": "2026-12-07",
+            "priority": "medium"
+          }
+        },
+        {
+          "endpoint": "POST /api/tasks/5/subtasks/",
+          "body": {
+            "title": "Write openapi.yaml schema",
+            "description": "Define paths, request bodies, and consistent error responses",
+            "completed": false,
+            "due_date": "2026-12-09",
+            "priority": "high"
+          }
+        },
+        {
+          "endpoint": "POST /api/tasks/5/subtasks/",
+          "body": {
+            "title": "Add AI test checklist notes",
+            "description": "Summarize edge cases missed by initial AI test generation",
+            "completed": false,
+            "due_date": "2026-12-10",
+            "priority": "low"
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "endpoint": "POST /api/tasks/",
+      "headers": {
+        "Content-Type": "application/json",
+        "Idempotency-Key": "task-006"
+      },
+      "body": {
+        "title": "Home maintenance winter prep",
+        "description": "Complete seasonal inspection and servicing before winter",
+        "completed": false,
+        "due_date": "2026-12-28",
+        "priority": "low"
+      },
+      "subtasks": [
+        {
+          "endpoint": "POST /api/tasks/6/subtasks/",
+          "body": {
+            "title": "Service heating system",
+            "description": "Schedule technician to inspect furnace and replace air filters",
+            "completed": false,
+            "due_date": "2026-12-22",
+            "priority": "medium"
+          }
+        },
+        {
+          "endpoint": "POST /api/tasks/6/subtasks/",
+          "body": {
+            "title": "Seal window drafts",
+            "description": "Apply weatherstripping around bedroom and living room windows",
+            "completed": false,
+            "due_date": "2026-12-25",
+            "priority": "low"
+          }
+        },
+        {
+          "endpoint": "POST /api/tasks/6/subtasks/",
+          "body": {
+            "title": "Test smoke and CO detectors",
+            "description": "Replace batteries and verify alarm alerts on all floors",
+            "completed": false,
+            "due_date": "2026-12-27",
+            "priority": "high"
+          }
+        }
+      ]
+    }
+  ],
+  "validation_and_rule_test_cases": {
+    "idempotency_conflict_422": {
+      "endpoint": "POST /api/tasks/",
+      "headers": {
+        "Content-Type": "application/json",
+        "Idempotency-Key": "task-001"
+      },
+      "body": {
+        "title": "Different payload with same key",
+        "description": "Should trigger 422 error shape",
+        "completed": false,
+        "due_date": "2026-12-01",
+        "priority": "low"
+      },
+      "expected_status": 422,
+      "expected_error_shape": {
+        "error": {
+          "code": "IDEMPOTENCY_CONFLICT",
+          "message": "Idempotency key reused with a different request body",
+          "details": []
+        }
+      }
+    },
+    "subtask_of_subtask_400": {
+      "endpoint": "POST /api/tasks/7/subtasks/",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": {
+        "title": "Nested subtask attempt",
+        "description": "Attempting to attach a subtask to an existing subtask ID",
+        "completed": false,
+        "due_date": "2026-12-02",
+        "priority": "low"
+      },
+      "expected_status": 400,
+      "expected_error_shape": {
+        "error": {
+          "code": "INVALID_SUBTASK_OPERATION",
+          "message": "A subtask cannot have subtasks or be broken down",
+          "details": []
+        }
+      }
+    }
+  }
+}
