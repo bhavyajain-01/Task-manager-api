@@ -36,7 +36,7 @@ Screenshot URL: [Add screenshot URL here]
 
 Natural language task parsing: Test natural language task input (post natural text form.png), verifying parser output and handling bad parser output (empty title, wrong type) with a breakpoint in debug mode.
 
-Screenshot URL: [Add screenshot URL here]
+Screenshot URL: [screenshots/post natural text form.png]
 
 Subtask constraints: Verify subtask creation and ensure subtasks of subtasks are rejected/handled properly.
 
